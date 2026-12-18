@@ -1,4 +1,4 @@
-# 🪐 Valkyrie
+# 🪐 Rajarshi Biswas
 
 ### 🦀 Full-Stack Developer specializing in Rust & High-Performance Systems Architecture
 
